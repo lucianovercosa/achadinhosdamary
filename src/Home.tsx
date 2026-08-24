@@ -13,10 +13,15 @@ export default function Home() {
       <div className="relative z-10 w-full">
         {/* Hero Section */}
         <section className="pt-16 pb-12 px-4 max-w-3xl mx-auto text-center">
-          <div className="flex justify-center mb-8">
-            <div className="w-40 h-40 md:w-48 md:h-48 rounded-full border-4 border-pink-500 p-1 flex items-center justify-center shadow-[0_0_40px_rgba(236,72,153,0.5)] bg-black/50 relative group">
+          <div className="flex justify-center mb-8 relative">
+            {/* Efeito Neon Externo Pulsante */}
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-44 h-44 md:w-52 md:h-52 bg-pink-500 rounded-full blur-[35px] opacity-70 animate-pulse pointer-events-none z-0"></div>
+            
+            <div className="w-40 h-40 md:w-48 md:h-48 rounded-full border-[3px] border-pink-300 p-1 flex items-center justify-center shadow-[0_0_50px_rgba(236,72,153,1)] bg-black/50 relative group z-10 hover:scale-105 transition-transform duration-500">
               <div className="w-full h-full rounded-full overflow-hidden relative bg-black">
-                <div className="absolute inset-0 bg-pink-500/10 group-hover:bg-pink-500/30 transition-colors pointer-events-none z-20"></div>
+                {/* Reflexo de luz na imagem */}
+                <div className="absolute inset-0 bg-gradient-to-tr from-white/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none z-20"></div>
+                <div className="absolute inset-0 bg-pink-500/10 group-hover:bg-transparent transition-colors pointer-events-none z-20"></div>
                 <img 
                   src="https://i.postimg.cc/k4BJmshz/Whats-App-Image-2026-08-24-at-13-40-26.jpg" 
                   alt="Mundo dos Achadinhos da Mary" 
@@ -48,17 +53,6 @@ export default function Home() {
           {/* Container Principal dos Botões */}
           <div className="flex flex-col items-center justify-center gap-6 mt-8">
             
-            {/* Chat Suporte Button (Discreto) */}
-            <a 
-              href="/chat"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 bg-black/40 text-pink-500/60 px-4 py-2 rounded-full border border-pink-900/30 hover:border-pink-500/80 hover:text-pink-400 hover:bg-black/80 transition-all backdrop-blur-md"
-            >
-              <MessageSquare className="w-4 h-4" />
-              <span className="font-bold text-[10px] tracking-widest uppercase">Falar com Suporte</span>
-            </a>
-
             {/* Action Buttons Container */}
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 w-full">
               {/* WhatsApp Button */}
