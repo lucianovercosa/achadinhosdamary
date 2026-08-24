@@ -1,4 +1,4 @@
-import { MessageCircle, Send, CheckCircle2, DoorOpen, Lock } from 'lucide-react';
+import { MessageCircle, Send, CheckCircle2, DoorOpen, Lock, MessageSquare } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -45,25 +45,40 @@ export default function Home() {
             </span>
           </div>
           
-          {/* Action Buttons Container */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mt-8">
-            {/* WhatsApp Button */}
+          {/* Container Principal dos Botões */}
+          <div className="flex flex-col items-center justify-center gap-6 mt-8">
+            
+            {/* Chat Suporte Button (Discreto) */}
             <a 
-              href="#" 
-              className="group flex items-center justify-center gap-3 w-full sm:w-auto min-w-[200px] bg-black/50 px-6 py-3.5 rounded-lg border border-[#00ff66]/50 hover:border-[#00ff66] hover:bg-[#00ff66]/10 hover:shadow-[0_0_25px_rgba(0,255,102,0.3)] transition-all duration-300 backdrop-blur-md"
+              href="/chat"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 bg-black/40 text-pink-500/60 px-4 py-2 rounded-full border border-pink-900/30 hover:border-pink-500/80 hover:text-pink-400 hover:bg-black/80 transition-all backdrop-blur-md"
             >
-              <MessageCircle className="w-5 h-5 text-[#00ff66]" />
-              <span className="text-[#00ff66] font-black text-base tracking-[0.15em] uppercase">WhatsApp</span>
+              <MessageSquare className="w-4 h-4" />
+              <span className="font-bold text-[10px] tracking-widest uppercase">Falar com Suporte</span>
             </a>
 
-            {/* Telegram Button */}
-            <a 
-              href="#" 
-              className="group flex items-center justify-center gap-3 w-full sm:w-auto min-w-[200px] bg-black/50 px-6 py-3.5 rounded-lg border border-[#00aeff]/50 hover:border-[#00aeff] hover:bg-[#00aeff]/10 hover:shadow-[0_0_25px_rgba(0,174,255,0.3)] transition-all duration-300 backdrop-blur-md"
-            >
-              <Send className="w-5 h-5 text-[#00aeff]" />
-              <span className="text-[#00aeff] font-black text-base tracking-[0.15em] uppercase">Telegram</span>
-            </a>
+            {/* Action Buttons Container */}
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 w-full">
+              {/* WhatsApp Button */}
+              <a 
+                href="#" 
+                className="group flex items-center justify-center gap-3 w-full sm:w-auto min-w-[200px] bg-black/50 px-6 py-3.5 rounded-lg border border-[#00ff66]/50 hover:border-[#00ff66] hover:bg-[#00ff66]/10 hover:shadow-[0_0_25px_rgba(0,255,102,0.3)] transition-all duration-300 backdrop-blur-md"
+              >
+                <MessageCircle className="w-5 h-5 text-[#00ff66]" />
+                <span className="text-[#00ff66] font-black text-base tracking-[0.15em] uppercase">WhatsApp</span>
+              </a>
+
+              {/* Telegram Button */}
+              <a 
+                href="#" 
+                className="group flex items-center justify-center gap-3 w-full sm:w-auto min-w-[200px] bg-black/50 px-6 py-3.5 rounded-lg border border-[#00aeff]/50 hover:border-[#00aeff] hover:bg-[#00aeff]/10 hover:shadow-[0_0_25px_rgba(0,174,255,0.3)] transition-all duration-300 backdrop-blur-md"
+              >
+                <Send className="w-5 h-5 text-[#00aeff]" />
+                <span className="text-[#00aeff] font-black text-base tracking-[0.15em] uppercase">Telegram</span>
+              </a>
+            </div>
           </div>
         </section>
 
