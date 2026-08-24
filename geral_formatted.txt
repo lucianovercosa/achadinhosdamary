@@ -1,0 +1,143 @@
+<body>
+<div class="bg">
+</div>
+<div class="page">  <header class="top">    <div class="brand">      <img src="assets/geral-logo.png?v=5" alt="Promo da Marília">    </div>    <div class="vip-label">Grupo VIP<em>entrada gratuita</em>
+</div>  </header>  <section class="hero">    <h1>Cupons e <em>Achadinhos</em> todo dia no seu celular</h1>    <p class="lead">Ofertas, cupons e bugs de preço com <strong>descontos de verdade</strong> — garimpados na Shopee, Mercado Livre, Amazon e Magalu — direto pra você.</p>    <div class="actions">      <a class="btn btn-wpp" data-cta="hero" href="/go/wpp/geral"> [SVG] Entrar no WhatsApp</a>      <a class="btn btn-tg" href="https://t.me/promodamarilia"> [SVG] Entrar no Telegram</a>    </div>  </section>
+<!-- offers-carousel:start -->  <section class="section offers-section" aria-labelledby="offers-title">    <h2 id="offers-title">Um gostinho do que chega pra você</h2>    <p class="offers-hint">Arraste para o lado para ver mais →</p>    <div class="offers-scroll">
+<div class="offer-card">        <div class="offer-img" aria-hidden="true">
+<img src="assets/offers/fone-bluetooth.jpg" alt="" loading="lazy">
+<span class="offer-discount">-40%</span>
+</div>        <div class="offer-body">          <div class="offer-store">
+<img src="assets/stores/amazon.svg" alt="Amazon" loading="lazy">
+</div>          <div class="offer-title">Fone de Ouvido Bluetooth</div>          <div class="offer-price">
+<span class="offer-price-old">R$99,90</span>
+<span class="offer-price-new">R$59,90</span>
+</div>          <div class="offer-note">achadinho recente</div>        </div>      </div>
+<div class="offer-card">        <div class="offer-img" aria-hidden="true">
+<img src="assets/offers/smart-tv-32.jpg" alt="" loading="lazy">
+<span class="offer-discount">-38%</span>
+</div>        <div class="offer-body">          <div class="offer-store">
+<img src="assets/stores/magalu.png" alt="Magalu" loading="lazy">
+</div>          <div class="offer-title">Smart TV 32 pol. Philco Roku</div>          <div class="offer-price">
+<span class="offer-price-old">R$1.299,00</span>
+<span class="offer-price-new">R$799,00</span>
+</div>          <div class="offer-note">oferta do grupo</div>        </div>      </div>
+<div class="offer-card">        <div class="offer-img" aria-hidden="true">
+<img src="assets/offers/tenis-casual.jpg" alt="" loading="lazy">
+<span class="offer-discount">-30%</span>
+</div>        <div class="offer-body">          <div class="offer-store">
+<img src="assets/stores/netshoes.png" alt="Netshoes" loading="lazy">
+</div>          <div class="offer-title">Tênis Casual Unissex</div>          <div class="offer-price">
+<span class="offer-price-old">R$229,90</span>
+<span class="offer-price-new">R$159,90</span>
+</div>          <div class="offer-note">oferta do grupo</div>        </div>      </div>
+<div class="offer-card">        <div class="offer-img" aria-hidden="true">
+<img src="assets/offers/frigideira-antiaderente.jpg" alt="" loading="lazy">
+<span class="offer-discount">-30%</span>
+</div>        <div class="offer-body">          <div class="offer-store">
+<img src="assets/stores/camicado.png" alt="Camicado" loading="lazy">
+</div>          <div class="offer-title">Frigideira Antiaderente 28cm</div>          <div class="offer-price">
+<span class="offer-price-old">R$99,90</span>
+<span class="offer-price-new">R$69,90</span>
+</div>          <div class="offer-note">confirmado por lá</div>        </div>      </div>
+<div class="offer-card">        <div class="offer-img" aria-hidden="true">
+<img src="assets/offers/geladeira-frost-free.jpg" alt="" loading="lazy">
+<span class="offer-discount">-31%</span>
+</div>        <div class="offer-body">          <div class="offer-store">
+<img src="assets/stores/magalu.png" alt="Magalu" loading="lazy">
+</div>          <div class="offer-title">Geladeira Frost Free 342L</div>          <div class="offer-price">
+<span class="offer-price-old">R$3.499,00</span>
+<span class="offer-price-new">R$2.399,00</span>
+</div>          <div class="offer-note">cupom verificado</div>        </div>      </div>
+<div class="offer-card">        <div class="offer-img" aria-hidden="true">
+<img src="assets/offers/mochila-notebook.jpg" alt="" loading="lazy">
+<span class="offer-discount">-31%</span>
+</div>        <div class="offer-body">          <div class="offer-store">
+<img src="assets/stores/mercadolivre.png" alt="Mercado Livre" loading="lazy">
+</div>          <div class="offer-title">Mochila Notebook Impermeável</div>          <div class="offer-price">
+<span class="offer-price-old">R$159,90</span>
+<span class="offer-price-new">R$109,90</span>
+</div>          <div class="offer-note">direto do grupo</div>        </div>      </div>    </div>  </section>    <!-- offers-carousel:end -->
+<section class="section">    <h2>Por que entrar?</h2>    <p class="sub">Economia de verdade, sem esforço.</p>    <div class="item">
+<div class="icon">🛒</div>
+<div>
+<h3>Ofertas todo dia</h3>
+<p>Promoções novas chegam diariamente, sem pausa.</p>
+</div>
+</div>    <div class="item">
+<div class="icon">🎫</div>
+<div>
+<h3>Cupons exclusivos</h3>
+<p>Códigos que só quem está no grupo recebe.</p>
+</div>
+</div>    <div class="item">
+<div class="icon">⚡</div>
+<div>
+<h3>Alertas na hora</h3>
+<p>Você é avisado assim que a oferta relâmpago aparece.</p>
+</div>
+</div>    <div class="item">
+<div class="icon">🧡</div>
+<div>
+<h3>100% gratuito</h3>
+<p>Entre, receba as promoções e saia quando quiser.</p>
+</div>
+</div>  </section>
+<section class="section faq">    <h2 style="margin-bottom:14px">Dúvidas</h2>    <details open>
+<summary>É grátis mesmo?</summary>
+<p>Sim. 100% gratuito. Você entra, recebe as promoções e sai quando quiser.</p>
+</details>    <details>
+<summary>Como vocês ganham dinheiro?</summary>
+<p>Quando alguém compra por um link que compartilhamos, a loja repassa uma pequena comissão. Isso mantém o grupo no ar.</p>
+</details>    <details>
+<summary>As promoções são confiáveis?</summary>
+<p>Sim. Só compartilhamos ofertas de lojas oficiais, com links testados.</p>
+</details>    <details>
+<summary>Vou receber spam?</summary>
+<p>Não. Só administradores postam promoções de verdade.</p>
+</details>  </section>
+<section class="section stores-section">    <h2>Lojas que garimpamos</h2>    <p class="sub">Só links oficiais e confiáveis.</p>    <div class="stores-grid">      <div class="store-tile store-tile-amazon">
+<img src="assets/stores/amazon.svg" alt="Amazon" loading="lazy">
+</div>      <div class="store-tile">
+<img src="assets/stores/shopee.svg" alt="Shopee" loading="lazy">
+</div>      <div class="store-tile">
+<img src="assets/stores/mercadolivre.png" alt="Mercado Livre" loading="lazy">
+</div>      <div class="store-tile store-tile-magalu">
+<img src="assets/stores/magalu.png?v=3" alt="Magalu" loading="lazy">
+</div>      <div class="store-tile store-tile-netshoes">
+<img src="assets/stores/netshoes.png" alt="Netshoes" loading="lazy">
+</div>      <div class="store-tile store-tile-camicado">
+<img src="assets/stores/camicado.png?v=1" alt="Camicado" loading="lazy">
+</div>    </div>  </section>
+<!-- seo-intro:start -->  <section class="seo-intro" aria-labelledby="seo-intro-geral">    <h2 id="seo-intro-geral">Cupons e achadinhos de todas as categorias</h2>    <p>Tudo chega em tempo real no seu celular. Você entra grátis, ativa as notificações se quiser e usa os links verificados antes que o estoque ou o cupom acabe.</p>  </section>
+<!-- seo-intro:end -->
+<div class="final">    <h2>Pronto pra parar de pagar caro?</h2>    <p>Entre agora — é grátis e sempre será.</p>    <div class="actions" style="margin-bottom:0">      <a class="btn btn-wpp" data-cta="final" href="/go/wpp/geral"> [SVG] Quero entrar no WhatsApp</a>      <a class="btn btn-tg" href="https://t.me/promodamarilia"> [SVG] Quero entrar no Telegram</a>    </div>  </div>
+<!-- blog-tips:start -->  <section class="blog-tips" aria-labelledby="blog-tips-geral">    <h2 id="blog-tips-geral">Dicas e guias</h2>    <ul>    <li>
+<a href="/blog/comparar-preco-antes-de-comprar-online/">Como comparar preço antes de comprar online sem cair em falsa promoção?</a>
+</li>    <li>
+<a href="/blog/grupo-telegram-promocoes-vale-pena/">Grupo de promoções no Telegram vale a pena?</a>
+</li>    <li>
+<a href="/blog/cupom-magalu-como-usar/">Como usar cupom no Magalu</a>
+</li>    <li class="blog-tips-more">
+<a href="/blog/geral/">Ver todos os guias de Geral</a>
+</li>    </ul>  </section>
+<!-- blog-tips:end -->  <footer class="footer">    <!-- seo-links:start -->
+<nav class="seo-links" aria-label="Navegação">  <a href="/">Início</a>  <a href="/blog/">Blog</a>  <a href="/blog/geral/">Blog Geral</a>  <a href="/beleza">Beleza</a>  <a href="/maternidade">Maternidade</a>  <a href="/tech">Tech</a>  <a href="/casa">Casa</a>  <a href="/moda">Moda</a>  <a href="/fitness">Fitness</a>  <a href="/perfume">Perfume</a>
+</nav>
+<!-- seo-links:end -->    <div class="trust">
+<span>✅ 100% gratuito</span>
+<span>🔒 Links verificados</span>
+<span>🚪 Saia quando quiser</span>
+</div>    <div>© 2026 Promo da Marília</div>  </footer>
+</div>
+<!-- sticky-cta:start -->
+<div class="sticky-cta" id="stickyCta" aria-hidden="true">  <a class="btn btn-wpp" data-cta="sticky" href="/go/wpp/geral"> [SVG] Entrar no grupo grátis</a>
+</div>
+<!-- sticky-cta:end -->
+<!-- popup-cta:start -->
+<div class="popup-cta" id="popupCta" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="popupCtaTitle">  <div class="popup-cta-card">    <button type="button" class="popup-cta-close" id="popupCtaClose" aria-label="Fechar">&times;</button>    <p class="popup-cta-brand">Promo da Marília</p>    <h2 class="popup-cta-title" id="popupCtaTitle">Ainda dá tempo de entrar</h2>    <p class="popup-cta-text">Cupons e achadinhos no WhatsApp ou Telegram — grátis, sem mensalidade.</p>    <div class="popup-cta-actions">    <a class="btn btn-wpp" data-cta="popup" href="/go/wpp/geral"> [SVG] Entrar no WhatsApp</a>    <a class="btn btn-tg" data-cta="popup" href="https://t.me/promodamarilia"> [SVG] Entrar no Telegram</a>    </div>  </div>
+</div>
+<!-- popup-cta:end -->
+<!-- Cloudflare Pages Analytics -->
+<!-- Cloudflare Pages Analytics -->
+</body>

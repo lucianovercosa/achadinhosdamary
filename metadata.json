@@ -1,0 +1,6 @@
+{
+  "name": "Promo da Marília",
+  "description": "Replica of Promo da Marília landing page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
